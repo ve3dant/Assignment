@@ -1,0 +1,13 @@
+//Write a program to print whether a number is even or odd, also take input from the user.
+import java.util.Scanner;
+public class Main {
+    static void main() {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if (a%2==0)
+            System.out.println("Even");
+        else {
+            System.out.println("Odd");
+        }
+    }
+}
